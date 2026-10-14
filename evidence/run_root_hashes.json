@@ -1,0 +1,69 @@
+{
+  "origin": "context-lift-v0/release-v0/MANIFEST.json",
+  "source_manifest_sha256": "58358ef3778d57c1697f0ca16227233b13144570b9f98fd1d40e1e68ba224933",
+  "source_manifest_files_checked": 43,
+  "source_manifest_hash_mismatches": 0,
+  "run_receipts": {
+    "context-lift-v0-gemma4-e4b-bare": {
+      "status": "PASS",
+      "root_hash": "2efd1e876426596673cfb55a9b969ffb8267dd906143aef47b615fd5869761fe",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-e4b-dump": {
+      "status": "PASS",
+      "root_hash": "97db5d291d70df4db31789c75ea28542c8750608031b4a5c26757a8cf5fe69a8",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-e4b-selected": {
+      "status": "PASS",
+      "root_hash": "6b838b044c7f11d948127bc32d7ec614b8daa9ce09589e2e6b07afc262e75492",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-e4b-oracle": {
+      "status": "PASS",
+      "root_hash": "219583f2a56f73818de4eaf785544d4543ffe34d5848034cc3b1206d654dc9e1",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-e4b-ctx12k-bare": {
+      "status": "PASS",
+      "root_hash": "f8df278bf542579ae9146d8cf3f7a8b0cea7f628e82d0cc9db4bd323b46b98eb",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-e4b-ctx12k-dump": {
+      "status": "PASS",
+      "root_hash": "f7e6c67420d43c1656355f21cb2dd4d62482ce234fc7e9179f037b12fb6ac555",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-e4b-ctx12k-selected": {
+      "status": "PASS",
+      "root_hash": "2db873bc51a60542ab6bbd2b4339fc24027d76b60dc64eca945e7ce3fc3c77b9",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-e4b-ctx12k-oracle": {
+      "status": "PASS",
+      "root_hash": "0fcd69b7dbd3f90600dfb71ce459f168d3d7383d6a16bda1c7190f64820d82ca",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-26b-a4b-ctx8k-bare": {
+      "status": "PASS",
+      "root_hash": "c0a95bb7eb227ed9a2989f5ae1919a623ecf9fbb629b71b1edfe9b911f63bc5d",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-26b-a4b-ctx8k-dump": {
+      "status": "PASS",
+      "root_hash": "ddfb0545ef03868c0e53857e4c6d861e41c4d2daf56b44ab68dfc347d18216bc",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-26b-a4b-ctx8k-selected": {
+      "status": "PASS",
+      "root_hash": "8de9593af3c2989b9c6a5fb9a9fe27ce5ec20a6e8c2cc12d689212792bcd196a",
+      "files_checked": 181
+    },
+    "context-lift-v0-gemma4-26b-a4b-ctx8k-oracle": {
+      "status": "PASS",
+      "root_hash": "860466e2c4f8954971a79423046fa6d80161035e6dc490b086211a85c2b3c48a",
+      "files_checked": 181
+    }
+  },
+  "note": "The full original run archives remain local; this list records their integrity-root hashes, not independent access to those archives."
+}

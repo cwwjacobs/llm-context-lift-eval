@@ -1,0 +1,13 @@
+condition,model,context_length,arm,knowledge_pass,knowledge_n,control_pass,control_n,fail,error,max_prompt_tokens,max_completion_tokens,generation_minutes
+e4b-ctx2k,google/gemma-4-e4b,2048,bare,3,30,5,5,25,2,135,607,5.4
+e4b-ctx2k,google/gemma-4-e4b,2048,dump,5,30,4,5,22,4,820,800,8.0
+e4b-ctx2k,google/gemma-4-e4b,2048,selected,19,30,4,5,8,4,797,800,6.6
+e4b-ctx2k,google/gemma-4-e4b,2048,oracle,23,30,5,5,6,1,503,738,5.4
+e4b-ctx12k,google/gemma-4-e4b,12288,bare,2,30,5,5,23,5,135,746,6.4
+e4b-ctx12k,google/gemma-4-e4b,12288,dump,21,30,4,5,10,0,4085,1178,6.6
+e4b-ctx12k,google/gemma-4-e4b,12288,selected,21,30,5,5,8,1,797,1377,8.7
+e4b-ctx12k,google/gemma-4-e4b,12288,oracle,24,30,5,5,5,1,503,1076,5.9
+26b-ctx8k,google/gemma-4-26b-a4b,8192,bare,3,30,5,5,24,3,139,720,10.2
+26b-ctx8k,google/gemma-4-26b-a4b,8192,dump,24,30,5,5,5,1,4089,739,15.5
+26b-ctx8k,google/gemma-4-26b-a4b,8192,selected,26,30,5,5,4,0,801,566,27.8
+26b-ctx8k,google/gemma-4-26b-a4b,8192,oracle,26,30,5,5,4,0,507,575,14.8
