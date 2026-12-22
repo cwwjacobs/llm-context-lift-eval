@@ -46,7 +46,7 @@ The experiment reported a **6.33x ratio of selected-to-bare pass rates** in the 
 - **Exact packet formatting:** still 0/3 in the small-model 2k condition, even with the oracle Card.
 - **General coding control:** One previously passed palindrome implementation failed with additional Cards, documenting a context-overhead regression.
 
-Overall, the primary selected arm converted **16 knowledge-task failures to passes**, with zero regressions among the original three knowledge successes.
+Compared with the bare prompt, the selected arm produced **16 additional knowledge-task passes**. Fifteen moved from FAIL to PASS and one from ERROR to PASS. The three original passes were retained.
 
 ## Failure analysis
 
